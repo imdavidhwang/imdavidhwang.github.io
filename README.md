@@ -9,11 +9,12 @@ Static site. Upload the whole "site" folder (index.html, og-image.jpg, assets/) 
 3. Replace the URL between the quotes for that name. Keep the quotes and the commas.
 4. Save and re-upload index.html.
 
-Names: reviews, book_call, listings, market_update, sold, instagram, facebook, tiktok, linkedin.
+Names: reviews, buying_plan, listings, market_update, sold, instagram, facebook, tiktok, linkedin.
 
-Current values (Dec 9, 2026):
+Current values (Dec 21, 2026):
 - reviews, listings, sold: https://www.zillow.com/profile/Imdavidhwang_
-- book_call, market_update, linkedin: mailto:david@pineapplehi.com (stand in until David sends the real links)
+- buying_plan: https://oahu-buying-plan.apps.grok.bot
+- market_update, linkedin: mailto:david@pineapplehi.com (stand in until David sends the real links)
 - instagram: https://www.instagram.com/imdavidhwang/
 - facebook: https://www.facebook.com/Hwang93
 - tiktok: https://www.tiktok.com/@davidhwang
