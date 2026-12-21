@@ -8,14 +8,14 @@
   on the page. The script at the bottom copies these URLs into
   every matching button and icon.
 
-  Missing right now: book_call, market_update, linkedin.
+  Missing right now: market_update, linkedin.
   They point to email (mailto) until David sends those links.
   ============================================================
 -->
 <script type="application/json" id="link-config">
 {
   "reviews":       "https://www.zillow.com/profile/Imdavidhwang_",
-  "book_call":     "mailto:david@pineapplehi.com",
+  "buying_plan":   "https://oahu-buying-plan.apps.grok.bot",
   "listings":      "https://www.zillow.com/profile/Imdavidhwang_",
   "market_update": "mailto:david@pineapplehi.com",
   "sold":          "https://www.zillow.com/profile/Imdavidhwang_",
@@ -28,9 +28,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>David Hwang</title>
-<meta name="description" content="Links from David Hwang, a Honolulu real estate broker. See client reviews, book a call, view my listings and sold homes, or get a free Oahu market update.">
+<meta name="description" content="Links from David Hwang, a Honolulu real estate broker. See client reviews, take the free Oahu buying plan quiz, view my listings and sold homes, or get a free Oahu market update.">
 <meta property="og:title" content="David Hwang">
-<meta property="og:description" content="Client reviews, book a call, my listings, a free Oahu market update, and sold homes.">
+<meta property="og:description" content="Client reviews, a free Oahu buying plan quiz, my listings, a free Oahu market update, and sold homes.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://imdavidhwang.github.io/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -111,7 +111,7 @@
     width: 48px; height: 48px; border-radius: 13px; object-fit: cover;
     border: 1.5px solid var(--gold);
   }
-  .btn .label { display: block; }
+  .btn .label { display: block; text-wrap: balance; }
 
   .group { width: calc(100% + 44px); margin: 30px -22px 0; }
   .group-title {
@@ -181,7 +181,7 @@
 
       <section class="links">
         <a class="btn" data-link="reviews" href="https://www.zillow.com/profile/Imdavidhwang_"><img class="thumb" src="thumb-1-reviews.jpg" alt=""><span class="label">Client reviews</span></a>
-        <a class="btn" data-link="book_call" href="mailto:david@pineapplehi.com"><img class="thumb" src="thumb-2-book.jpg" alt=""><span class="label">Book a call</span></a>
+        <a class="btn" data-link="buying_plan" href="https://oahu-buying-plan.apps.grok.bot"><img class="thumb" src="thumb-2-book.jpg" alt=""><span class="label">Free Oahu Buying Plan Quiz</span></a>
         <a class="btn" data-link="listings" href="https://www.zillow.com/profile/Imdavidhwang_"><img class="thumb" src="thumb-3-ilikai.jpg" alt=""><span class="label">My listings</span></a>
         <a class="btn" data-link="market_update" href="mailto:david@pineapplehi.com"><img class="thumb" src="thumb-4-market.jpg" alt=""><span class="label">Free Oahu market update</span></a>
         <a class="btn" data-link="sold" href="https://www.zillow.com/profile/Imdavidhwang_"><img class="thumb" src="thumb-5-sold.jpg" alt=""><span class="label">Sold homes</span></a>
